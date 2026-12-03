@@ -1,0 +1,30 @@
+column_index,processed_column_index,source_column_index,bmUnit,nationalGridBmUnitId,nationalGridBmUnit,elexonBmUnit,eic,fuelType,leadPartyName,bmUnitType,fpnFlag,bmUnitName,leadPartyId,generationCapacity,demandCapacity,productionOrConsumptionFlag,gspGroupId,gspGroupName,interconnectorId,latitude,longitude,geo_precision,geo_source,n_observations
+0,15,9170,T_BLKWW-1,BLKWW-1,BLKWW-1,T_BLKWW-1,48W00000BLKWW-1L,WIND,Blackcraig Wind Farm Limited,T,true,Blackcraig Windfarm,BLK2017,56.216,-0.8,P,,,,55.117955,-4.033976,plant,power_station_dictionary,17520
+1,19,9178,T_BRBEO-1,BRBEO-1,BRBEO-1,T_BRBEO-1,48W00000BRBEO-17,WIND,Burbo Extension Limited,T,true,BURBO_EXTENSION,DONG010,257.7,-5,P,,,,53.487739,-3.19582,plant,power_station_dictionary,17520
+2,34,9221,T_CRDEW-1,CRDEW-1,CRDEW-1,T_CRDEW-1,,WIND,EDF Energy Customers Limited,T,true,Crossdykes WF-1,LENCO,24,-2,C,,,,55.1763,-3.1698,plant,power_station_dictionary,17520
+3,38,9227,T_CRMLW-1,CRMLW-1,CRMLW-1,T_CRMLW-1,48W00000CRMLW-1E,WIND,EDF Energy Customers Limited,T,true,Corriemoillie,LENCO,48,0,C,,,,57.694245,-4.838531,plant,power_station_dictionary,17520
+4,56,9260,T_DDGNO-4,DDGNO-4,DDGNO-4,T_DDGNO-4,48W00000DDGNO-48,WIND,Dudgeon Offshore Wind Ltd,T,true,Dudgeon Generator BMU 4,DUDGEON,102,-1.4,P,,,,53.249,1.39,plant,power_station_dictionary,17520
+5,65,9290,T_DWEXW-1,DWEXW-1,DWEXW-1,T_DWEXW-1,,WIND,Douglas West Extension Ltd,T,true,Douglas West Extension,DWEL,65.51,-16.365,P,,,,,,none,,16032
+6,72,9308,T_FALGW-1,FALGW-1,FALGW-1,T_FALGW-1,48W00000FALGW-1T,WIND,Fallago Rig Wind Farm Limited,T,true,Fallago Rig Wind Farm,FALLAGO,144,-2.5,P,,,,55.936895,-2.768555,plant,power_station_dictionary,17520
+7,76,9330,T_GANW-11,GAOFO-1,GAOFO-1,T_GANW-11,48W00000GAOFO-13,WIND,Galloper Offshore WindFarm Ltd,T,true,Galloper OSP 11,GALOWFL,88,-3,P,,,,51.893,2.035,plant,power_station_dictionary,17520
+8,126,9454,T_LARYW-4,LARYO-4,LARYO-4,T_LARYW-4,48W00000LARYO-4T,WIND,London Array Limited,T,true,London Array BMU4,LAOWF,191.099,-10.56,P,,,,51.645294,1.362305,plant,power_station_dictionary,17520
+9,130,9466,T_LNCSW-1,LNCSO-1,LNCSO-1,T_LNCSW-1,48W00000LNCSO-1R,WIND,Lincs Wind Farm Ltd,T,true,Lincs wind farm offshore BMU1,LINCSWFL,150,-4,P,,,,53.265213,0.527344,plant,power_station_dictionary,17520
+10,160,9549,T_RCBKO-2,RCBKO-2,RCBKO-2,T_RCBKO-2,48W00000RCBKO-2Q,WIND,Race Bank Wind Farm Ltd,T,true,RACE_BANK_Z02,DONG011,290,-3,P,,,,53.276,0.841,plant,power_station_dictionary,17520
+11,167,9562,T_SAKNW-1,SAKNW-1,SAKNW-1,T_SAKNW-1,,WIND,Sandy Knowe Wind Farm Ltd,T,true,Sandy Knowe Wind Farm,SANDYWF1,87,-1,P,,,,,,none,,17520
+12,183,9587,T_SHRSW-2,SHRSO-2,SHRSO-2,T_SHRSW-2,48W00000SHRSO-2W,WIND,Scira Offshore Energy Limited,T,true,Sheringham Shoal Unit 2,SCIRA,158.4,-1.1,P,,,,53.135,1.147,plant,power_station_dictionary,17520
+13,217,9676,T_WHIHW-1,WHIHW-1,WHIHW-1,T_WHIHW-1,48W00000WHIHW-15,WIND,Whiteside Hill,T,true,Whiteside Hill WF,WHWF1985,27.52,-0.1,P,,,,55.3239,-4.0178,plant,power_station_dictionary,17520
+14,23,9192,T_CDCL-1,CDCL-1,CDCL-1,T_CDCL-1,48W000000CDCL-1P,CCGT,Uniper UK Limited,T,true,T_CDCL-1,EECL,445,-12,P,,,,53.219191,-0.86792,plant,power_station_dictionary,17520
+15,31,9203,T_CNQPS-4,CNQPS-4,CNQPS-4,T_CNQPS-4,48W00000CNQPS-48,CCGT,Uniper UK Limited,T,true,T_CNQPS-4,EECL,356,-20,P,,,,53.231871,-3.080651,plant,power_station_dictionary,17520
+16,57,9263,T_DIDCB5,DIDCB5,DIDCB5,T_DIDCB5,48W000000DIDCB5C,CCGT,RWE Generation UK plc,T,true,Didcot B main unit 5,INNOGY01,770,-11,P,,,,51.62363,-1.26757,plant,power_station_dictionary,17520
+17,88,9351,T_GRAI-7,GRAI-7,GRAI-7,T_GRAI-7,48W000000GRAI-7Y,CCGT,Uniper UK Limited,T,true,T_GRAI-7,EECL,468,-14,P,,,,51.47454,0.703125,plant,power_station_dictionary,17520
+18,122,9448,T_LAGA-1,LAGA-1,LAGA-1,T_LAGA-1,48W000000LAGA-14,CCGT,EP UK INVESTMENTS LIMITED,T,true,Langage Power Station,EPUKI,905,-30,P,,,,50.492463,-3.966064,plant,power_station_dictionary,17520
+19,150,9517,T_PEHE-1,PEHE-1,PEHE-1,T_PEHE-1,48W000000PEHE-15,CCGT,SSE Thermal Generation,T,true,Peterhead Block 1,SSETGSL,1200,-0.074,P,,,,57.527622,-1.867676,plant,power_station_dictionary,17520
+20,152,9521,T_PEMB-21,PEMB-21,PEMB-21,T_PEMB-21,48W00000PEMB-21Q,CCGT,RWE Generation UK plc,T,true,Pembroke Unit 21,INNOGY01,475,-15,P,,,,51.684368,-4.996378,plant,power_station_dictionary,17520
+21,154,9523,T_PEMB-41,PEMB-41,PEMB-41,T_PEMB-41,48W00000PEMB-41K,CCGT,RWE Generation UK plc,T,true,Pembroke Unit 41,INNOGY01,475,-15,P,,,,51.684368,-4.996378,plant,power_station_dictionary,17520
+22,169,9565,T_SCCL-1,SCCL-1,SCCL-1,T_SCCL-1,48W000000SCCL-1U,CCGT,SCCL,T,true,Unit 1,SALTEND,408.2,-10,P,,,,53.833081,-0.131836,plant,power_station_dictionary,17520
+23,171,9567,T_SCCL-3,SCCL-3,SCCL-3,T_SCCL-3,48W000000SCCL-3Q,CCGT,SCCL,T,true,Unit 3,SALTEND,409.3,-77.5,P,,,,53.833081,-0.131836,plant,power_station_dictionary,17520
+24,180,9584,T_SHBA-1,SHBA-1,SHBA-1,T_SHBA-1,48W000000SHBA-1C,CCGT,EP UK INVESTMENTS LIMITED,T,true,SOUTH HUMBER BANK P/S PHASE 1,EPUKI,821.4,-10,P,,,,53.618579,-0.131836,plant,power_station_dictionary,17520
+25,190,9607,T_STAY-2,STAY-2,STAY-2,T_STAY-2,48W000000STAY-2W,CCGT,RWE Generation UK plc,T,true,Staythorpe Unit 2,INNOGY01,464,-15,P,,,,53.041213,-0.98877,plant,power_station_dictionary,17520
+26,197,9618,T_SUTB-1,SUTB-1,SUTB-1,T_SUTB-1,48W000000SUTB-1P,CCGT,SUTTON BRIDGE POWER GENERATION,T,true,BMUid for Sutton Bridge Power,SUTTBRGE,850,-8,P,,,,52.62306,0.098877,plant,power_station_dictionary,17520
+27,198,9620,T_SVRP-10,SVRP-10,SVRP-10,T_SVRP-10,48W00000SVRP-10A,CCGT,Severn Power Limited,T,true,Dong Energy Severn Power Ut 10,DONGSVR,425,-9,P,,,,51.549234,-2.973376,plant,power_station_dictionary,17520
+28,211,9668,T_WBURB-1,WBURB-1,WBURB-1,T_WBURB-1,48W00000WBURB-19,CCGT,West Burton B Limited,T,true,West Burton B Unit 1,WESTBURB,470,-60,P,,,,53.363665,-0.53833,plant,power_station_dictionary,17520

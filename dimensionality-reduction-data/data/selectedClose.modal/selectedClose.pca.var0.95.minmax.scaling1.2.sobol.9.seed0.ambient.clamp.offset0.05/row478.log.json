@@ -1,0 +1,13 @@
+{
+  "row": 478,
+  "matrix": "/mnt/share/gaojiaoshe/data/selectedClose.pca.var0.95.minmax.scaling1.2.sobol.9.seed0.ambient.clamp.npy",
+  "offset_scale": 0.05,
+  "timeout_seconds": 160,
+  "status": "skipped",
+  "input": "row478.json",
+  "output": "row478_results.json",
+  "stdout": "row478.stdout",
+  "stable": false,
+  "proper": true,
+  "pole_count": 1300
+}

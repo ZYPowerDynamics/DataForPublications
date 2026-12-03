@@ -1,0 +1,15 @@
+{
+  "matrix_file_name": "selectedClose.pca.var0.95.minmax.scaling1.2.sobol.9.seed0.ambient.clamp.npy",
+  "offset_scale": 0.05,
+  "start_time": "2026-12-02T00:34:18+08:00",
+  "time_since_start_seconds": 246.522,
+  "vectors_to_execute": 512,
+  "vectors_executed": 512,
+  "vectors_to_be_executed": 0,
+  "stable": 285,
+  "unstable": 220,
+  "timeout": 7,
+  "average_time_per_vector_seconds": 35.217,
+  "estimated_time_left_seconds": 0.0,
+  "estimated_end_time": "2026-12-02T00:38:25+08:00"
+}

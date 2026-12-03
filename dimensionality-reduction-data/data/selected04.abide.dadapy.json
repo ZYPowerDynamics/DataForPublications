@@ -1,0 +1,20 @@
+{
+  "source": "/mnt/share/gaojiaoshe/data/selected04.npy",
+  "method": "abide",
+  "library": "dadapy",
+  "library_version": "0.3.4",
+  "commit": "d729b8835e771001ec7ba6ca68938b737b96edae",
+  "id": 3.2676819089332363,
+  "ids": [
+    3.1509857681050772,
+    3.279368558859628,
+    3.2656622398570656,
+    3.268147736079394,
+    3.2673830037133387,
+    3.2676819089332363
+  ],
+  "alpha": 1e-06,
+  "max_k": 100,
+  "n_iter": 5,
+  "shell_ratio": "min(0.975, 0.2032 ** (1/d))"
+}

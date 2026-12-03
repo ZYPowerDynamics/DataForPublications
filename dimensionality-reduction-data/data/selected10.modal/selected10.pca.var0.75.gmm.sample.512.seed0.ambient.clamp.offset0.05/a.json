@@ -1,0 +1,15 @@
+{
+  "matrix_file_name": "selected10.pca.var0.75.gmm.sample.512.seed0.ambient.clamp.npy",
+  "offset_scale": 0.05,
+  "start_time": "2026-11-29T13:31:14+08:00",
+  "time_since_start_seconds": 1253.666,
+  "vectors_to_execute": 512,
+  "vectors_executed": 512,
+  "vectors_to_be_executed": 0,
+  "stable": 287,
+  "unstable": 225,
+  "timeout": 0,
+  "average_time_per_vector_seconds": 2.449,
+  "estimated_time_left_seconds": 0.0,
+  "estimated_end_time": "2026-11-29T13:52:08+08:00"
+}

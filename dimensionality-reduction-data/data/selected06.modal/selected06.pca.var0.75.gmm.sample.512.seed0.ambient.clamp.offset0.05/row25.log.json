@@ -1,0 +1,13 @@
+{
+  "row": 25,
+  "matrix": "/mnt/share/gaojiaoshe/data/selected06.pca.var0.75.gmm.sample.512.seed0.ambient.clamp.npy",
+  "offset_scale": 0.05,
+  "timeout_seconds": 160,
+  "status": "done",
+  "input": "row25.json",
+  "output": "row25_results.json",
+  "stdout": "row25.stdout",
+  "stable": true,
+  "proper": true,
+  "pole_count": 1300
+}

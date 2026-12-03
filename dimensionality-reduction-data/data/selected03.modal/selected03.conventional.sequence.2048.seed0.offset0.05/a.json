@@ -1,0 +1,15 @@
+{
+  "matrix_file_name": "selected03.conventional.sequence.2048.seed0.npy",
+  "offset_scale": 0.05,
+  "start_time": "2026-11-29T02:27:18+08:00",
+  "time_since_start_seconds": 4614.262,
+  "vectors_to_execute": 2048,
+  "vectors_executed": 2048,
+  "vectors_to_be_executed": 0,
+  "stable": 1145,
+  "unstable": 903,
+  "timeout": 0,
+  "average_time_per_vector_seconds": 2.253,
+  "estimated_time_left_seconds": 0.0,
+  "estimated_end_time": "2026-11-29T03:44:12+08:00"
+}

@@ -1,0 +1,11 @@
+{
+  "row": 206,
+  "matrix": "/mnt/share/gaojiaoshe/data/selected07.pca.var0.75.minmax.scaling1.2.sobol.9.seed0.ambient.clamp.npy",
+  "offset_scale": 0.05,
+  "timeout_seconds": 160,
+  "status": "timeout",
+  "input": "row206.json",
+  "output": "row206_results.json",
+  "stdout": "row206.stdout",
+  "error": "MATLAB exceeded 160 seconds"
+}

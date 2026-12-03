@@ -1,0 +1,13 @@
+{
+  "row": 1657,
+  "matrix": "/mnt/share/gaojiaoshe/data/selected09.conventional.sequence.2048.seed0.npy",
+  "offset_scale": 0.05,
+  "timeout_seconds": 160,
+  "status": "done",
+  "input": "row1657.json",
+  "output": "row1657_results.json",
+  "stdout": "row1657.stdout",
+  "stable": true,
+  "proper": true,
+  "pole_count": 1300
+}
